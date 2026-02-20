@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+    color: white;
+}
+p{
+    text-align: center;
+    font-size:xx-large;
+    color: white;
+}
+body{
+    background-color: blue;
+}
+a{
+    color: white;
+}
+.small-img{
+    width: 200px;
+    height: auto;
+}
+   
